@@ -1,0 +1,587 @@
+{
+  "generated_at_iso": "2026-12-21T16:07:59Z",
+  "generated_at_cet": "21 december 2026, 17:07 CET",
+  "monitoring_started_at": "2026-12-21",
+  "check_interval_minutes": 15,
+  "overall_status": "degraded",
+  "summary_nl": "Alle 7 gemeten portalen zijn bereikbaar. Vertraagd: GISTRID (4.317 ms).",
+  "portals": [
+    {
+      "id": "eu-diwass",
+      "name": "EU DIWASS (ENV-TRACES)",
+      "country": "EU",
+      "country_name": "Europese Unie",
+      "category": "Europees portaal",
+      "url": "https://webgate.ec.europa.eu/env-traces/",
+      "final_url": "https://webgate.ec.europa.eu/env-traces/login",
+      "status": "operational",
+      "status_label_nl": "Bereikbaar",
+      "http_status": 200,
+      "response_time_ms": 2077,
+      "checked_at_iso": "2026-12-21T16:07:52Z",
+      "note_nl": "Antwoord in 2.077 ms (HTTP 200).",
+      "history": [
+        {
+          "t": "2026-12-21T15:47:25Z",
+          "status": "up",
+          "ms": 1808
+        },
+        {
+          "t": "2026-12-21T15:47:46Z",
+          "status": "up",
+          "ms": 1461
+        },
+        {
+          "t": "2026-12-21T15:53:45Z",
+          "status": "up",
+          "ms": 1432
+        },
+        {
+          "t": "2026-12-21T15:54:59Z",
+          "status": "up",
+          "ms": 1800
+        },
+        {
+          "t": "2026-12-21T15:55:35Z",
+          "status": "up",
+          "ms": 1538
+        },
+        {
+          "t": "2026-12-21T16:07:52Z",
+          "status": "up",
+          "ms": 2077
+        }
+      ]
+    },
+    {
+      "id": "eu-login",
+      "name": "EU Login (ECAS)",
+      "country": "EU",
+      "country_name": "Europese Unie",
+      "category": "Authenticatie",
+      "url": "https://ecas.ec.europa.eu/cas/login",
+      "final_url": "https://ecas.ec.europa.eu/cas/login",
+      "status": "operational",
+      "status_label_nl": "Bereikbaar",
+      "http_status": 200,
+      "response_time_ms": 1180,
+      "checked_at_iso": "2026-12-21T16:07:53Z",
+      "note_nl": "Antwoord in 1.180 ms (HTTP 200).",
+      "history": [
+        {
+          "t": "2026-12-21T15:47:25Z",
+          "status": "up",
+          "ms": 999
+        },
+        {
+          "t": "2026-12-21T15:47:46Z",
+          "status": "up",
+          "ms": 988
+        },
+        {
+          "t": "2026-12-21T15:53:45Z",
+          "status": "up",
+          "ms": 1737
+        },
+        {
+          "t": "2026-12-21T15:54:59Z",
+          "status": "up",
+          "ms": 757
+        },
+        {
+          "t": "2026-12-21T15:55:35Z",
+          "status": "up",
+          "ms": 1209
+        },
+        {
+          "t": "2026-12-21T16:07:53Z",
+          "status": "up",
+          "ms": 1180
+        }
+      ]
+    },
+    {
+      "id": "nl-ilt",
+      "name": "ILT (EVOA en DIWASS)",
+      "country": "NL",
+      "country_name": "Nederland",
+      "category": "Nationaal portaal",
+      "url": "https://www.ilent.nl/onderwerpen/afval/afvaltransport-evoa/regels-afvaltransport/herziene-evoa/diwass-voor-internationaal-afvaltransport",
+      "final_url": "https://www.ilent.nl/onderwerpen/afval/afvaltransport-evoa/regels-afvaltransport/herziene-evoa/diwass-voor-internationaal-afvaltransport",
+      "status": "operational",
+      "status_label_nl": "Bereikbaar",
+      "http_status": 200,
+      "response_time_ms": 400,
+      "checked_at_iso": "2026-12-21T16:07:53Z",
+      "note_nl": "Antwoord in 400 ms (HTTP 200).",
+      "history": [
+        {
+          "t": "2026-12-21T15:47:25Z",
+          "status": "up",
+          "ms": 431
+        },
+        {
+          "t": "2026-12-21T15:47:46Z",
+          "status": "up",
+          "ms": 56
+        },
+        {
+          "t": "2026-12-21T15:53:45Z",
+          "status": "up",
+          "ms": 777
+        },
+        {
+          "t": "2026-12-21T15:54:59Z",
+          "status": "up",
+          "ms": 298
+        },
+        {
+          "t": "2026-12-21T15:55:35Z",
+          "status": "up",
+          "ms": 296
+        },
+        {
+          "t": "2026-12-21T16:07:53Z",
+          "status": "up",
+          "ms": 400
+        }
+      ]
+    },
+    {
+      "id": "be-ovam",
+      "name": "OVAM EVOA-loket",
+      "country": "BE",
+      "country_name": "België (Vlaanderen)",
+      "category": "Nationaal portaal",
+      "url": "https://evoa.ovam.be/",
+      "final_url": "https://evoa.ovam.be/",
+      "status": "operational",
+      "status_label_nl": "Bereikbaar",
+      "http_status": 200,
+      "response_time_ms": 634,
+      "checked_at_iso": "2026-12-21T16:07:54Z",
+      "note_nl": "Antwoord in 634 ms (HTTP 200).",
+      "history": [
+        {
+          "t": "2026-12-21T15:47:25Z",
+          "status": "up",
+          "ms": 543
+        },
+        {
+          "t": "2026-12-21T15:47:46Z",
+          "status": "up",
+          "ms": 587
+        },
+        {
+          "t": "2026-12-21T15:53:45Z",
+          "status": "up",
+          "ms": 579
+        },
+        {
+          "t": "2026-12-21T15:54:59Z",
+          "status": "up",
+          "ms": 558
+        },
+        {
+          "t": "2026-12-21T15:55:35Z",
+          "status": "up",
+          "ms": 584
+        },
+        {
+          "t": "2026-12-21T16:07:54Z",
+          "status": "up",
+          "ms": 634
+        }
+      ]
+    },
+    {
+      "id": "de-eregd",
+      "name": "GADSYS / eREG-D",
+      "country": "DE",
+      "country_name": "Duitsland",
+      "category": "Nationaal portaal",
+      "url": "https://eaev.gadsys.de/intelliform/forms/GADSYS/IKA/eREG-D/index",
+      "final_url": "https://eaev.gadsys.de/intelliform/forms/GADSYS/IKA/eREG-D/index",
+      "status": "operational",
+      "status_label_nl": "Bereikbaar",
+      "http_status": 200,
+      "response_time_ms": 793,
+      "checked_at_iso": "2026-12-21T16:07:55Z",
+      "note_nl": "Antwoord in 793 ms (HTTP 200).",
+      "history": [
+        {
+          "t": "2026-12-21T15:47:25Z",
+          "status": "up",
+          "ms": 781
+        },
+        {
+          "t": "2026-12-21T15:47:46Z",
+          "status": "up",
+          "ms": 563
+        },
+        {
+          "t": "2026-12-21T15:53:45Z",
+          "status": "up",
+          "ms": 1012
+        },
+        {
+          "t": "2026-12-21T15:54:59Z",
+          "status": "up",
+          "ms": 783
+        },
+        {
+          "t": "2026-12-21T15:55:35Z",
+          "status": "up",
+          "ms": 731
+        },
+        {
+          "t": "2026-12-21T16:07:55Z",
+          "status": "up",
+          "ms": 793
+        }
+      ]
+    },
+    {
+      "id": "fr-gistrid",
+      "name": "GISTRID",
+      "country": "FR",
+      "country_name": "Frankrijk",
+      "category": "Nationaal portaal",
+      "url": "https://gistrid.din.developpement-durable.gouv.fr/",
+      "final_url": "https://identite.din.developpement-durable.gouv.fr/user/auth/chooseschema",
+      "status": "degraded",
+      "status_label_nl": "Vertraagd",
+      "http_status": 200,
+      "response_time_ms": 4317,
+      "checked_at_iso": "2026-12-21T16:07:59Z",
+      "note_nl": "Bereikbaar, maar traag: antwoord in 4.317 ms (HTTP 200).",
+      "history": [
+        {
+          "t": "2026-12-21T15:47:25Z",
+          "status": "degraded",
+          "ms": 5001
+        },
+        {
+          "t": "2026-12-21T15:47:46Z",
+          "status": "degraded",
+          "ms": 3902
+        },
+        {
+          "t": "2026-12-21T15:53:45Z",
+          "status": "degraded",
+          "ms": 5005
+        },
+        {
+          "t": "2026-12-21T15:54:59Z",
+          "status": "degraded",
+          "ms": 4668
+        },
+        {
+          "t": "2026-12-21T15:55:35Z",
+          "status": "degraded",
+          "ms": 4477
+        },
+        {
+          "t": "2026-12-21T16:07:59Z",
+          "status": "degraded",
+          "ms": 4317
+        }
+      ]
+    },
+    {
+      "id": "pl-bdo",
+      "name": "BDO-register",
+      "country": "PL",
+      "country_name": "Polen",
+      "category": "Nationaal portaal",
+      "url": "https://rejestr-bdo.mos.gov.pl/",
+      "final_url": "https://rejestr-bdo.mos.gov.pl/",
+      "status": "operational",
+      "status_label_nl": "Bereikbaar",
+      "http_status": 200,
+      "response_time_ms": 413,
+      "checked_at_iso": "2026-12-21T16:07:59Z",
+      "note_nl": "Antwoord in 413 ms (HTTP 200).",
+      "history": [
+        {
+          "t": "2026-12-21T15:47:25Z",
+          "status": "up",
+          "ms": 742
+        },
+        {
+          "t": "2026-12-21T15:47:46Z",
+          "status": "up",
+          "ms": 311
+        },
+        {
+          "t": "2026-12-21T15:53:45Z",
+          "status": "up",
+          "ms": 538
+        },
+        {
+          "t": "2026-12-21T15:54:59Z",
+          "status": "up",
+          "ms": 718
+        },
+        {
+          "t": "2026-12-21T15:55:35Z",
+          "status": "up",
+          "ms": 219
+        },
+        {
+          "t": "2026-12-21T16:07:59Z",
+          "status": "up",
+          "ms": 413
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "checked_at_iso": "2026-12-21T15:47:25Z",
+      "overall_status": "degraded",
+      "results": {
+        "eu-diwass": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 1808
+        },
+        "eu-login": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 999
+        },
+        "nl-ilt": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 431
+        },
+        "be-ovam": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 543
+        },
+        "de-eregd": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 781
+        },
+        "fr-gistrid": {
+          "status": "degraded",
+          "http_status": 200,
+          "response_time_ms": 5001
+        },
+        "pl-bdo": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 742
+        }
+      }
+    },
+    {
+      "checked_at_iso": "2026-12-21T15:47:46Z",
+      "overall_status": "degraded",
+      "results": {
+        "eu-diwass": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 1461
+        },
+        "eu-login": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 988
+        },
+        "nl-ilt": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 56
+        },
+        "be-ovam": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 587
+        },
+        "de-eregd": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 563
+        },
+        "fr-gistrid": {
+          "status": "degraded",
+          "http_status": 200,
+          "response_time_ms": 3902
+        },
+        "pl-bdo": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 311
+        }
+      }
+    },
+    {
+      "checked_at_iso": "2026-12-21T15:53:45Z",
+      "overall_status": "degraded",
+      "results": {
+        "eu-diwass": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 1432
+        },
+        "eu-login": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 1737
+        },
+        "nl-ilt": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 777
+        },
+        "be-ovam": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 579
+        },
+        "de-eregd": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 1012
+        },
+        "fr-gistrid": {
+          "status": "degraded",
+          "http_status": 200,
+          "response_time_ms": 5005
+        },
+        "pl-bdo": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 538
+        }
+      }
+    },
+    {
+      "checked_at_iso": "2026-12-21T15:54:59Z",
+      "overall_status": "degraded",
+      "results": {
+        "eu-diwass": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 1800
+        },
+        "eu-login": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 757
+        },
+        "nl-ilt": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 298
+        },
+        "be-ovam": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 558
+        },
+        "de-eregd": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 783
+        },
+        "fr-gistrid": {
+          "status": "degraded",
+          "http_status": 200,
+          "response_time_ms": 4668
+        },
+        "pl-bdo": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 718
+        }
+      }
+    },
+    {
+      "checked_at_iso": "2026-12-21T15:55:35Z",
+      "overall_status": "degraded",
+      "results": {
+        "eu-diwass": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 1538
+        },
+        "eu-login": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 1209
+        },
+        "nl-ilt": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 296
+        },
+        "be-ovam": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 584
+        },
+        "de-eregd": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 731
+        },
+        "fr-gistrid": {
+          "status": "degraded",
+          "http_status": 200,
+          "response_time_ms": 4477
+        },
+        "pl-bdo": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 219
+        }
+      }
+    },
+    {
+      "checked_at_iso": "2026-12-21T16:07:59Z",
+      "overall_status": "degraded",
+      "results": {
+        "eu-diwass": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 2077
+        },
+        "eu-login": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 1180
+        },
+        "nl-ilt": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 400
+        },
+        "be-ovam": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 634
+        },
+        "de-eregd": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 793
+        },
+        "fr-gistrid": {
+          "status": "degraded",
+          "http_status": 200,
+          "response_time_ms": 4317
+        },
+        "pl-bdo": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 413
+        }
+      }
+    }
+  ]
+}
