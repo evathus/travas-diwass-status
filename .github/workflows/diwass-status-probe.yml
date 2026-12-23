@@ -1,0 +1,66 @@
+# Meet elke 15 minuten de 7 DIWASS-portalen en publiceert status.json op GitHub Pages.
+# Lokaal concept Travas, 21 december 2026. Pages-bron in de repo-instellingen: "GitHub Actions".
+name: DIWASS-status meting
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+# Nooit twee metingen tegelijk: anders overschrijven ze elkaars history.
+concurrency:
+  group: diwass-status-probe
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Repo ophalen
+        uses: actions/checkout@v5
+
+      - name: Python instellen
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Portalen meten (leest site/status.json en vult de rolling history aan)
+        run: python scripts/probe_diwass_status.py site/status.json
+
+      - name: status.json terugschrijven naar de repo (zodat de history bewaard blijft)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/status.json
+          if git diff --cached --quiet; then
+            echo "Geen wijziging in status.json"
+            exit 0
+          fi
+          git commit -m "Meting $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep 5
+          done
+          echo "Pushen mislukt na 3 pogingen" >&2
+          exit 1
+
+      - name: Pages instellen
+        uses: actions/configure-pages@v5
+
+      - name: Pages-artifact uploaden
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+      - name: Publiceren op GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
