@@ -1,10 +1,10 @@
 {
-  "generated_at_iso": "2026-12-27T14:58:32Z",
-  "generated_at_cet": "27 december 2026, 15:58 CET",
+  "generated_at_iso": "2026-12-27T19:28:26Z",
+  "generated_at_cet": "27 december 2026, 20:28 CET",
   "monitoring_started_at": "2026-12-21",
   "check_interval_minutes": 15,
   "overall_status": "degraded",
-  "summary_nl": "Alle 7 gemeten portalen zijn bereikbaar. Vertraagd: GISTRID (4.973 ms).",
+  "summary_nl": "6 van de 7 gemeten portalen zijn bereikbaar. Storing gemeten bij GISTRID.",
   "portals": [
     {
       "id": "eu-diwass",
@@ -17,9 +17,9 @@
       "status": "operational",
       "status_label_nl": "Bereikbaar",
       "http_status": 200,
-      "response_time_ms": 2033,
-      "checked_at_iso": "2026-12-27T14:58:21Z",
-      "note_nl": "Antwoord in 2.033 ms (HTTP 200).",
+      "response_time_ms": 1348,
+      "checked_at_iso": "2026-12-27T19:27:45Z",
+      "note_nl": "Antwoord in 1.348 ms (HTTP 200).",
       "history": [
         {
           "t": "2026-12-21T15:47:25Z",
@@ -140,6 +140,11 @@
           "t": "2026-12-27T14:58:21Z",
           "status": "up",
           "ms": 2033
+        },
+        {
+          "t": "2026-12-27T19:27:45Z",
+          "status": "up",
+          "ms": 1348
         }
       ]
     },
@@ -154,9 +159,9 @@
       "status": "operational",
       "status_label_nl": "Bereikbaar",
       "http_status": 200,
-      "response_time_ms": 1311,
-      "checked_at_iso": "2026-12-27T14:58:23Z",
-      "note_nl": "Antwoord in 1.311 ms (HTTP 200).",
+      "response_time_ms": 818,
+      "checked_at_iso": "2026-12-27T19:27:46Z",
+      "note_nl": "Antwoord in 818 ms (HTTP 200).",
       "history": [
         {
           "t": "2026-12-21T15:47:25Z",
@@ -277,6 +282,11 @@
           "t": "2026-12-27T14:58:23Z",
           "status": "up",
           "ms": 1311
+        },
+        {
+          "t": "2026-12-27T19:27:46Z",
+          "status": "up",
+          "ms": 818
         }
       ]
     },
@@ -291,9 +301,9 @@
       "status": "operational",
       "status_label_nl": "Bereikbaar",
       "http_status": 200,
-      "response_time_ms": 645,
-      "checked_at_iso": "2026-12-27T14:58:23Z",
-      "note_nl": "Antwoord in 645 ms (HTTP 200).",
+      "response_time_ms": 741,
+      "checked_at_iso": "2026-12-27T19:27:46Z",
+      "note_nl": "Antwoord in 741 ms (HTTP 200).",
       "history": [
         {
           "t": "2026-12-21T15:47:25Z",
@@ -414,6 +424,11 @@
           "t": "2026-12-27T14:58:23Z",
           "status": "up",
           "ms": 645
+        },
+        {
+          "t": "2026-12-27T19:27:46Z",
+          "status": "up",
+          "ms": 741
         }
       ]
     },
@@ -428,9 +443,9 @@
       "status": "operational",
       "status_label_nl": "Bereikbaar",
       "http_status": 200,
-      "response_time_ms": 868,
-      "checked_at_iso": "2026-12-27T14:58:24Z",
-      "note_nl": "Antwoord in 868 ms (HTTP 200).",
+      "response_time_ms": 564,
+      "checked_at_iso": "2026-12-27T19:27:47Z",
+      "note_nl": "Antwoord in 564 ms (HTTP 200).",
       "history": [
         {
           "t": "2026-12-21T15:47:25Z",
@@ -551,6 +566,11 @@
           "t": "2026-12-27T14:58:24Z",
           "status": "up",
           "ms": 868
+        },
+        {
+          "t": "2026-12-27T19:27:47Z",
+          "status": "up",
+          "ms": 564
         }
       ]
     },
@@ -565,9 +585,9 @@
       "status": "operational",
       "status_label_nl": "Bereikbaar",
       "http_status": 200,
-      "response_time_ms": 1320,
-      "checked_at_iso": "2026-12-27T14:58:25Z",
-      "note_nl": "Antwoord in 1.320 ms (HTTP 200).",
+      "response_time_ms": 848,
+      "checked_at_iso": "2026-12-27T19:27:48Z",
+      "note_nl": "Antwoord in 848 ms (HTTP 200).",
       "history": [
         {
           "t": "2026-12-21T15:47:25Z",
@@ -688,6 +708,11 @@
           "t": "2026-12-27T14:58:25Z",
           "status": "up",
           "ms": 1320
+        },
+        {
+          "t": "2026-12-27T19:27:48Z",
+          "status": "up",
+          "ms": 848
         }
       ]
     },
@@ -698,13 +723,13 @@
       "country_name": "Frankrijk",
       "category": "Nationaal portaal",
       "url": "https://gistrid.din.developpement-durable.gouv.fr/",
-      "final_url": "https://identite.din.developpement-durable.gouv.fr/user/auth/chooseschema",
-      "status": "degraded",
-      "status_label_nl": "Vertraagd",
-      "http_status": 200,
-      "response_time_ms": 4973,
-      "checked_at_iso": "2026-12-27T14:58:30Z",
-      "note_nl": "Bereikbaar, maar traag: antwoord in 4.973 ms (HTTP 200).",
+      "final_url": "https://gistrid.din.developpement-durable.gouv.fr/",
+      "status": "outage",
+      "status_label_nl": "Storing",
+      "http_status": null,
+      "response_time_ms": null,
+      "checked_at_iso": "2026-12-27T19:28:26Z",
+      "note_nl": "Geen antwoord binnen 12 seconden.",
       "history": [
         {
           "t": "2026-12-21T15:47:25Z",
@@ -825,6 +850,11 @@
           "t": "2026-12-27T14:58:30Z",
           "status": "degraded",
           "ms": 4973
+        },
+        {
+          "t": "2026-12-27T19:28:26Z",
+          "status": "down",
+          "ms": null
         }
       ]
     },
@@ -839,9 +869,9 @@
       "status": "operational",
       "status_label_nl": "Bereikbaar",
       "http_status": 200,
-      "response_time_ms": 1281,
-      "checked_at_iso": "2026-12-27T14:58:32Z",
-      "note_nl": "Antwoord in 1.281 ms (HTTP 200).",
+      "response_time_ms": 359,
+      "checked_at_iso": "2026-12-27T19:28:26Z",
+      "note_nl": "Antwoord in 359 ms (HTTP 200).",
       "history": [
         {
           "t": "2026-12-21T15:47:25Z",
@@ -962,6 +992,11 @@
           "t": "2026-12-27T14:58:32Z",
           "status": "up",
           "ms": 1281
+        },
+        {
+          "t": "2026-12-27T19:28:26Z",
+          "status": "up",
+          "ms": 359
         }
       ]
     }
@@ -1948,6 +1983,47 @@
           "status": "operational",
           "http_status": 200,
           "response_time_ms": 1281
+        }
+      }
+    },
+    {
+      "checked_at_iso": "2026-12-27T19:28:26Z",
+      "overall_status": "degraded",
+      "results": {
+        "eu-diwass": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 1348
+        },
+        "eu-login": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 818
+        },
+        "nl-ilt": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 741
+        },
+        "be-ovam": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 564
+        },
+        "de-eregd": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 848
+        },
+        "fr-gistrid": {
+          "status": "outage",
+          "http_status": null,
+          "response_time_ms": null
+        },
+        "pl-bdo": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 359
         }
       }
     }
