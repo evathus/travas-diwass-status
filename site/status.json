@@ -1,10 +1,10 @@
 {
-  "generated_at_iso": "2026-12-27T01:30:40Z",
-  "generated_at_cet": "27 december 2026, 02:30 CET",
+  "generated_at_iso": "2026-12-27T07:46:31Z",
+  "generated_at_cet": "27 december 2026, 08:46 CET",
   "monitoring_started_at": "2026-12-21",
   "check_interval_minutes": 15,
   "overall_status": "degraded",
-  "summary_nl": "Alle 7 gemeten portalen zijn bereikbaar. Vertraagd: GISTRID (5.487 ms). 1 portaal schermt geautomatiseerde controle af: OVAM EVOA-loket.",
+  "summary_nl": "Alle 7 gemeten portalen zijn bereikbaar. Vertraagd: GISTRID (3.782 ms).",
   "portals": [
     {
       "id": "eu-diwass",
@@ -17,9 +17,9 @@
       "status": "operational",
       "status_label_nl": "Bereikbaar",
       "http_status": 200,
-      "response_time_ms": 2168,
-      "checked_at_iso": "2026-12-27T01:30:29Z",
-      "note_nl": "Antwoord in 2.168 ms (HTTP 200).",
+      "response_time_ms": 1455,
+      "checked_at_iso": "2026-12-27T07:46:22Z",
+      "note_nl": "Antwoord in 1.455 ms (HTTP 200).",
       "history": [
         {
           "t": "2026-12-21T15:47:25Z",
@@ -130,6 +130,11 @@
           "t": "2026-12-27T01:30:29Z",
           "status": "up",
           "ms": 2168
+        },
+        {
+          "t": "2026-12-27T07:46:22Z",
+          "status": "up",
+          "ms": 1455
         }
       ]
     },
@@ -144,9 +149,9 @@
       "status": "operational",
       "status_label_nl": "Bereikbaar",
       "http_status": 200,
-      "response_time_ms": 1505,
-      "checked_at_iso": "2026-12-27T01:30:31Z",
-      "note_nl": "Antwoord in 1.505 ms (HTTP 200).",
+      "response_time_ms": 1222,
+      "checked_at_iso": "2026-12-27T07:46:23Z",
+      "note_nl": "Antwoord in 1.222 ms (HTTP 200).",
       "history": [
         {
           "t": "2026-12-21T15:47:25Z",
@@ -257,6 +262,11 @@
           "t": "2026-12-27T01:30:31Z",
           "status": "up",
           "ms": 1505
+        },
+        {
+          "t": "2026-12-27T07:46:23Z",
+          "status": "up",
+          "ms": 1222
         }
       ]
     },
@@ -271,9 +281,9 @@
       "status": "operational",
       "status_label_nl": "Bereikbaar",
       "http_status": 200,
-      "response_time_ms": 1462,
-      "checked_at_iso": "2026-12-27T01:30:32Z",
-      "note_nl": "Antwoord in 1.462 ms (HTTP 200).",
+      "response_time_ms": 502,
+      "checked_at_iso": "2026-12-27T07:46:24Z",
+      "note_nl": "Antwoord in 502 ms (HTTP 200).",
       "history": [
         {
           "t": "2026-12-21T15:47:25Z",
@@ -384,6 +394,11 @@
           "t": "2026-12-27T01:30:32Z",
           "status": "up",
           "ms": 1462
+        },
+        {
+          "t": "2026-12-27T07:46:24Z",
+          "status": "up",
+          "ms": 502
         }
       ]
     },
@@ -395,12 +410,12 @@
       "category": "Nationaal portaal",
       "url": "https://evoa.ovam.be/",
       "final_url": "https://evoa.ovam.be/",
-      "status": "restricted",
-      "status_label_nl": "Afgeschermd",
-      "http_status": 403,
-      "response_time_ms": 313,
-      "checked_at_iso": "2026-12-27T01:30:32Z",
-      "note_nl": "Bereikbaar, maar het portaal weigert geautomatiseerde controle (HTTP 403). Dat zegt niets over de werking voor ingelogde gebruikers.",
+      "status": "operational",
+      "status_label_nl": "Bereikbaar",
+      "http_status": 200,
+      "response_time_ms": 1047,
+      "checked_at_iso": "2026-12-27T07:46:25Z",
+      "note_nl": "Antwoord in 1.047 ms (HTTP 200).",
       "history": [
         {
           "t": "2026-12-21T15:47:25Z",
@@ -511,6 +526,11 @@
           "t": "2026-12-27T01:30:32Z",
           "status": "up",
           "ms": 313
+        },
+        {
+          "t": "2026-12-27T07:46:25Z",
+          "status": "up",
+          "ms": 1047
         }
       ]
     },
@@ -525,9 +545,9 @@
       "status": "operational",
       "status_label_nl": "Bereikbaar",
       "http_status": 200,
-      "response_time_ms": 1216,
-      "checked_at_iso": "2026-12-27T01:30:34Z",
-      "note_nl": "Antwoord in 1.216 ms (HTTP 200).",
+      "response_time_ms": 1184,
+      "checked_at_iso": "2026-12-27T07:46:26Z",
+      "note_nl": "Antwoord in 1.184 ms (HTTP 200).",
       "history": [
         {
           "t": "2026-12-21T15:47:25Z",
@@ -638,6 +658,11 @@
           "t": "2026-12-27T01:30:34Z",
           "status": "up",
           "ms": 1216
+        },
+        {
+          "t": "2026-12-27T07:46:26Z",
+          "status": "up",
+          "ms": 1184
         }
       ]
     },
@@ -652,9 +677,9 @@
       "status": "degraded",
       "status_label_nl": "Vertraagd",
       "http_status": 200,
-      "response_time_ms": 5487,
-      "checked_at_iso": "2026-12-27T01:30:39Z",
-      "note_nl": "Bereikbaar, maar traag: antwoord in 5.487 ms (HTTP 200).",
+      "response_time_ms": 3782,
+      "checked_at_iso": "2026-12-27T07:46:30Z",
+      "note_nl": "Bereikbaar, maar traag: antwoord in 3.782 ms (HTTP 200).",
       "history": [
         {
           "t": "2026-12-21T15:47:25Z",
@@ -765,6 +790,11 @@
           "t": "2026-12-27T01:30:39Z",
           "status": "degraded",
           "ms": 5487
+        },
+        {
+          "t": "2026-12-27T07:46:30Z",
+          "status": "degraded",
+          "ms": 3782
         }
       ]
     },
@@ -779,9 +809,9 @@
       "status": "operational",
       "status_label_nl": "Bereikbaar",
       "http_status": 200,
-      "response_time_ms": 1172,
-      "checked_at_iso": "2026-12-27T01:30:40Z",
-      "note_nl": "Antwoord in 1.172 ms (HTTP 200).",
+      "response_time_ms": 1488,
+      "checked_at_iso": "2026-12-27T07:46:31Z",
+      "note_nl": "Antwoord in 1.488 ms (HTTP 200).",
       "history": [
         {
           "t": "2026-12-21T15:47:25Z",
@@ -892,6 +922,11 @@
           "t": "2026-12-27T01:30:40Z",
           "status": "up",
           "ms": 1172
+        },
+        {
+          "t": "2026-12-27T07:46:31Z",
+          "status": "up",
+          "ms": 1488
         }
       ]
     }
@@ -1796,6 +1831,47 @@
           "status": "operational",
           "http_status": 200,
           "response_time_ms": 1172
+        }
+      }
+    },
+    {
+      "checked_at_iso": "2026-12-27T07:46:31Z",
+      "overall_status": "degraded",
+      "results": {
+        "eu-diwass": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 1455
+        },
+        "eu-login": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 1222
+        },
+        "nl-ilt": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 502
+        },
+        "be-ovam": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 1047
+        },
+        "de-eregd": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 1184
+        },
+        "fr-gistrid": {
+          "status": "degraded",
+          "http_status": 200,
+          "response_time_ms": 3782
+        },
+        "pl-bdo": {
+          "status": "operational",
+          "http_status": 200,
+          "response_time_ms": 1488
         }
       }
     }
