@@ -28,6 +28,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -316,10 +317,11 @@ def main():
     ctx = ssl.create_default_context()
     prev = load_previous(out)
 
-    results = []
-    for portal in PORTALS:
-        r = probe(portal, ctx)
-        results.append(r)
+    # Gelijktijdig meten houdt een run kort, ook als portalen niet antwoorden.
+    # map() bewaart de volgorde van PORTALS, dus de uitvoer verandert niet.
+    with ThreadPoolExecutor(max_workers=len(PORTALS)) as pool:
+        results = list(pool.map(lambda portal: probe(portal, ctx), PORTALS))
+    for r in results:
         print(f"{r['id']:<11} {r['status']:<12} HTTP {r['http_status']!s:<5} {r['response_time_ms']!s:>6} ms  {r['final_url']}", flush=True)
 
     now = datetime.now(timezone.utc)

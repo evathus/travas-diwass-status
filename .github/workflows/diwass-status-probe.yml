@@ -1,11 +1,19 @@
-# Meet elke 15 minuten de 7 DIWASS-portalen en publiceert status.json op GitHub Pages.
-# Lokaal concept Travas, 21 december 2026. Pages-bron in de repo-instellingen: "GitHub Actions".
+# Meet elk kwartier de 7 DIWASS-portalen en publiceert status.json op GitHub Pages.
+# cron-job.org start de meting via workflow_dispatch. De schedule hieronder is het
+# vangnet: GitHub voert die in de praktijk maar enkele keren per dag uit.
+# Pages-bron in de repo-instellingen: "GitHub Actions".
 name: DIWASS-status meting
 
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '3,18,33,48 * * * *'
   workflow_dispatch:
+    inputs:
+      bron:
+        description: Wie de meting start (alleen voor de logs)
+        type: string
+        required: false
+        default: handmatig
 
 permissions:
   contents: write
@@ -20,7 +28,7 @@ concurrency:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -33,34 +41,80 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Portalen meten (leest site/status.json en vult de rolling history aan)
-        run: python scripts/probe_diwass_status.py site/status.json
-
-      - name: status.json terugschrijven naar de repo (zodat de history bewaard blijft)
+      - name: Git-naam instellen en bron loggen
+        env:
+          BRON: ${{ inputs.bron || github.event_name }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/status.json
-          if git diff --cached --quiet; then
-            echo "Geen wijziging in status.json"
-            exit 0
-          fi
-          git commit -m "Meting $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3; do
-            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
-            sleep 5
-          done
-          echo "Pushen mislukt na 3 pogingen" >&2
-          exit 1
+          printf 'Gestart door: %s\n' "$BRON"
+
+      # Stopt bij elke fout behalve "branch bestaat niet", zodat historiek niet verloren gaat.
+      - name: Vorige metingen ophalen uit branch metingen
+        run: python scripts/metingen_opslag.py ophalen --status site/status.json --toestand meldingen-status.json
+
+      - name: Vorige meting jonger dan 10 minuten? Dan overslaan
+        id: leeftijd
+        run: python scripts/metingen_opslag.py leeftijd --status site/status.json --min-minuten 10
+
+      - name: Portalen meten (leest site/status.json en vult de rolling history aan)
+        id: meting
+        if: steps.leeftijd.outputs.meten == 'ja'
+        run: python scripts/probe_diwass_status.py site/status.json
+
+      - name: Storingen bepalen
+        id: detectie
+        if: steps.meting.outcome == 'success'
+        continue-on-error: true
+        run: python scripts/storingsdetectie.py detecteer --status site/status.json --toestand meldingen-status.json
+
+      - name: Metingen bewaren in branch metingen (vervangt de vorige commit)
+        id: bewaren
+        if: steps.meting.outcome == 'success'
+        run: python scripts/metingen_opslag.py bewaren --status site/status.json --toestand meldingen-status.json
 
       - name: Pages instellen
+        if: steps.meting.outcome == 'success'
         uses: actions/configure-pages@v5
 
       - name: Pages-artifact uploaden
+        if: steps.meting.outcome == 'success'
         uses: actions/upload-pages-artifact@v4
         with:
           path: site
 
       - name: Publiceren op GitHub Pages
         id: deployment
+        if: steps.meting.outcome == 'success'
         uses: actions/deploy-pages@v4
+
+      # Pas na de publicatie, zodat een fout hier status.json nooit tegenhoudt.
+      - name: Meldingen versturen
+        id: versturen
+        if: ${{ !cancelled() && steps.bewaren.outcome == 'success' && steps.detectie.outcome == 'success' && steps.detectie.outputs.wachtrij != '0' }}
+        continue-on-error: true
+        timeout-minutes: 8
+        env:
+          MELDINGEN_URL: ${{ vars.MELDINGEN_URL }}
+          MELDINGEN_SECRET: ${{ secrets.MELDINGEN_SECRET }}
+        run: python scripts/storingsdetectie.py verstuur --toestand meldingen-status.json
+
+      - name: Wachtrij bewaren
+        if: ${{ !cancelled() && steps.versturen.outcome == 'success' }}
+        continue-on-error: true
+        run: python scripts/metingen_opslag.py bewaren --status site/status.json --toestand meldingen-status.json
+
+      # GitHub zet workflows in een openbare repo na 60 dagen zonder activiteit uit.
+      # Eén commit per 25 dagen op main voorkomt dat en ververst het startpunt.
+      - name: Reservekopie op main (maximaal eens per 25 dagen)
+        if: ${{ !cancelled() && steps.bewaren.outcome == 'success' }}
+        continue-on-error: true
+        run: |
+          leeftijd=$(( $(date +%s) - $(git log -1 --format=%ct) ))
+          if [ "$leeftijd" -lt $((25 * 86400)) ]; then
+            echo "Laatste commit op main is recent genoeg."
+            exit 0
+          fi
+          git add site/status.json
+          git commit -m "Reservekopie status.json $(date -u +%Y-%m-%d)"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
