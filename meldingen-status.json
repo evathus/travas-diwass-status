@@ -1,0 +1,70 @@
+{
+  "versie": 1,
+  "laatst_verwerkt": "2027-01-02T19:08:15Z",
+  "portalen": {
+    "eu-diwass": {
+      "down_reeks": 0,
+      "eerste_down": null,
+      "laatste_down": null,
+      "op_reeks": 0,
+      "eerste_op": null,
+      "incident": null,
+      "afkoelen_tot": null
+    },
+    "eu-login": {
+      "down_reeks": 0,
+      "eerste_down": null,
+      "laatste_down": null,
+      "op_reeks": 0,
+      "eerste_op": null,
+      "incident": null,
+      "afkoelen_tot": null
+    },
+    "nl-ilt": {
+      "down_reeks": 0,
+      "eerste_down": null,
+      "laatste_down": null,
+      "op_reeks": 0,
+      "eerste_op": null,
+      "incident": null,
+      "afkoelen_tot": null
+    },
+    "be-ovam": {
+      "down_reeks": 0,
+      "eerste_down": null,
+      "laatste_down": null,
+      "op_reeks": 0,
+      "eerste_op": null,
+      "incident": null,
+      "afkoelen_tot": null
+    },
+    "de-eregd": {
+      "down_reeks": 0,
+      "eerste_down": null,
+      "laatste_down": null,
+      "op_reeks": 0,
+      "eerste_op": null,
+      "incident": null,
+      "afkoelen_tot": null
+    },
+    "fr-gistrid": {
+      "down_reeks": 1,
+      "eerste_down": "2027-01-02T19:08:15Z",
+      "laatste_down": "2027-01-02T19:08:15Z",
+      "op_reeks": 0,
+      "eerste_op": null,
+      "incident": null,
+      "afkoelen_tot": null
+    },
+    "pl-bdo": {
+      "down_reeks": 0,
+      "eerste_down": null,
+      "laatste_down": null,
+      "op_reeks": 0,
+      "eerste_op": null,
+      "incident": null,
+      "afkoelen_tot": null
+    }
+  },
+  "wachtrij": []
+}
